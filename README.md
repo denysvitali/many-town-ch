@@ -6,8 +6,8 @@
 
 ## Contents
 
-- **31 features** (**29 CC0-1.0 GLB models**, 174,224 triangles, ~10.8 MB total) + **2 commercial shopfront claims**
-- **Zürich** (`ch/zh/zurich/`): Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs; shape measured, piers and details inferred)
+- **34 features** (**32 CC0-1.0 GLB models**, 199,472 triangles, ~13 MB total) + **2 commercial shopfront claims**
+- **Zürich** (`ch/zh/zurich/`): Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, tracks to 100 m beyond, two platforms with roofs, retaining walls; shape measured, piers and details inferred)
 - **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
 - **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
 - **Paradiso** (`ch/ti/paradiso/`): 2 Via Geretta commercial shopfront claims (`ground.use`, `wall.colour`)
