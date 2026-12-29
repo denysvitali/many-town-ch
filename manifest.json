@@ -1,8 +1,8 @@
 {
   "format": 1,
   "project": {
-    "name": "fsdviz",
-    "url": "https://github.com/denysvitali/fsdviz",
+    "name": "many-town-ch",
+    "url": "https://github.com/denysvitali/many-town-ch/",
     "credit": "Denys Vitali"
   },
   "confirmed": {
@@ -13,9 +13,9 @@
   },
   "sources": [
     {
-      "id": "fsdviz",
-      "name": "Modelled for fsdviz",
-      "url": "https://github.com/denysvitali/fsdviz",
+      "id": "many-town-ch",
+      "name": "Modelled for many-town-ch",
+      "url": "https://github.com/denysvitali/many-town-ch/",
       "own": true,
       "licence": "CC0-1.0"
     },

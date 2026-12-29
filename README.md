@@ -1,6 +1,6 @@
 # many-town-ch
 
-3D landmark package for Switzerland (Zürich, Lugano, Paradiso, and Bissone), converted from [fsdviz](https://github.com/denysvitali/fsdviz) for [many.town](https://many.town).
+3D landmark package for Switzerland (Zürich, Lugano, Paradiso, and Bissone) for [many.town](https://many.town).
 
 ![Landmark previews](preview.png)
 
@@ -15,13 +15,13 @@
 ## Credit
 
 - **Author:** Denys Vitali
-- **Project:** [denysvitali/fsdviz](https://github.com/denysvitali/fsdviz)
+- **Repository:** [https://github.com/denysvitali/many-town-ch/](https://github.com/denysvitali/many-town-ch/)
 
 ## Sources & Licences
 
 | Source | Licence | Notes |
 | --- | --- | --- |
-| [fsdviz](https://github.com/denysvitali/fsdviz) (Denys Vitali) | `CC0-1.0` | Authored 3D landmark models and architectural interpretations |
+| [many-town-ch](https://github.com/denysvitali/many-town-ch/) (Denys Vitali) | `CC0-1.0` | Authored 3D landmark models and architectural interpretations |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | `ODbL-1.0` | Building footprints, courtyard rings, and OSM way/relation/node IDs (2026-12-29) |
 | [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2024/2025), LN02 elevations (`© swisstopo`) |
 | [swisstopo swissSURFACE3D](https://www.swisstopo.admin.ch/en/height-model-swisssurface3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Measured canopy heights in Lugano (`© swisstopo`) |
