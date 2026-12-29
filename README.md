@@ -1,1 +1,27 @@
 # many-town-ch
+
+3D landmark package for Switzerland (Zürich, Lugano, Paradiso, and Bissone), converted from [fsdviz](https://github.com/denysvitali/fsdviz) for [many.town](https://many.town).
+
+![Landmark previews](preview.png)
+
+## Contents
+
+- **28 features** (**26 CC0-1.0 GLB models**, 161,552 triangles, ~9.8 MB total) + **2 commercial shopfront claims**
+- **Zürich** (`ch/zh/zurich/`): Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain)
+- **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
+- **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
+- **Paradiso** (`ch/ti/paradiso/`): 2 Via Geretta commercial shopfront claims (`ground.use`, `wall.colour`)
+
+## Credit
+
+- **Author:** Denys Vitali
+- **Project:** [denysvitali/fsdviz](https://github.com/denysvitali/fsdviz)
+
+## Sources & Licences
+
+| Source | Licence | Notes |
+| --- | --- | --- |
+| [fsdviz](https://github.com/denysvitali/fsdviz) (Denys Vitali) | `CC0-1.0` | Authored 3D landmark models and architectural interpretations |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | `ODbL-1.0` | Building footprints, courtyard rings, and OSM way/relation/node IDs (2026-12-29) |
+| [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2024/2025), LN02 elevations (`© swisstopo`) |
+| [swisstopo swissSURFACE3D](https://www.swisstopo.admin.ch/en/height-model-swisssurface3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Measured canopy heights in Lugano (`© swisstopo`) |
