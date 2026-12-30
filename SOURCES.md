@@ -253,3 +253,10 @@ Six houses flank the lane to the river. [swissBUILDINGS3D 3.0, 2021 sheet 1208-4
 | 49 | 1346368 | 3CF52B9 | 564.2 | Short gable with a flat-roofed offset wing |
 
 Original CC0 models dated to the survey. Overhangs are simplified, especially at 40. Façade colours, openings, balconies, chimney details and roof finishes are inferred. Paths between buildings and spaces beneath balconies remain open. No interiors or terrain are included.
+
+## Chur – Hofsteig and the western Hof
+
+Six original CC0 models follow [swissBUILDINGS3D 3.0, 1195-24, 2022 release © swisstopo](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1195-24/swissbuildings3d_3_0_2022_1195-24_2056_5728.gdb.zip). Floor, Wall and Roof record 2522A0… dates to June 2014. Simplified LV95 wall lines and roof control points were divided at inferred party walls with [OpenStreetMap contributors](https://www.openstreetmap.org/#map=20/46.84778/9.53465) and [federal address points](https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Hof%20Chur&type=locations&origins=address&sr=2056&limit=30) as guides. LN02 bases approximate local ground from swisstopo heights at the [lower arch](https://api3.geo.admin.ch/rest/services/height?easting=2759785&northing=1190655), [south row](https://api3.geo.admin.ch/rest/services/height?easting=2759796&northing=1190634) and [north row](https://api3.geo.admin.ch/rest/services/height?easting=2759809&northing=1190652).
+
+- Hof 1 and the adjoining Hofsteig south wing follow the [gate approach](https://www.openstreetmap.org/way/239188137) and [Chur Tourismus description](https://www.graubuenden.ch/de/ausflugsziele/bischoefliches-schloss-hof). The through stair, vault, railings and clearances are inferred.
+- Hof 2 and 4 flank the south side. Hof 5 and 7 share the long northern hip. The [court view towards the tower](https://commons.wikimedia.org/wiki/File:Bisch%C3%B6flicher_Hof_Chur_mit_Hofturm.jpg) informed the flared tiled cap, dormers, window proportions and shutter colours. Bay counts, rear elevations, chimneys, entrances and finishes are estimates. Names are descriptive.
