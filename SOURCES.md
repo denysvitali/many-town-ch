@@ -238,3 +238,18 @@ The passage between the school and chapel remains open. Bay counts, window and d
 Five adjoining survey groups flank [upper Grand-Pont](https://map.geo.admin.ch/#/map?lang=fr&center=2593972,1120380&z=11). The [federal address search](https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Rue%20du%20Grand-Pont%20Sion&type=locations&origins=address&sr=2056&limit=50) locates the street. The original CC0 models use simplified Floor boundaries and selected eave, ridge and turret measurements from [swissBUILDINGS3D 3.0, sheet 1306-21, 2020](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1306-21/swissbuildings3d_3_0_2020_1306-21_2056_5728.gdb.zip), © swisstopo. Building_solid records 1439 (east corner), 2180 (east turret), 1437 (uphill wings), 1451 (west court) and 769 (west spire) give June 2016 as the source month. These labels describe the models. Each retains connected wings as one unit.
 
 LV95 positions were converted individually to WGS84 and local east/up/south metres. Approximate low ground levels of 520.4, 521.1, 522.1, 521.1 and 519.8 m respectively use [swisstopo height samples](https://api3.geo.admin.ch/rest/services/height?easting=2593975&northing=1120380) beside the blocks. The uphill thresholds are approximate. Lanes between blocks remain clear. The roof joins, chimneys, recessed arches, glazing, shutters, balconies, finishes and colours are interpretations. The date refers to the surveyed forms only.
+
+## Interlaken — Postgasse at the Aare
+
+Six houses flank the lane to the river. [swissBUILDINGS3D 3.0, 2021 sheet 1208-43, © swisstopo](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1208-43/swissbuildings3d_3_0_2021_1208-43_2056_5728.citygml.zip) supplies simplified ground rings and ridge and eaves controls. Heights subtract the lowest [swisstopo height service](https://api3.geo.admin.ch/rest/services/height?easting=2631811&northing=1170897) sample at simplified hull corners from the surveyed roof maximum. Ground estimates are in metres LN02. [SWISSIMAGE © swisstopo](https://map.geo.admin.ch/#/map?center=2631810,1170890&z=11&bgLayer=ch.swisstopo.swissimage) informed roof tones, solar panels and spacing. The [federal building register](https://api3.geo.admin.ch/rest/services/all/MapServer/identify?geometry=2631740,1170850,2631870,1170930&geometryType=esriGeometryEnvelope&sr=2056&mapExtent=2631700,1170800,2631900,1171000&imageDisplay=800,800,96&tolerance=0&layers=all:ch.bfs.gebaeude_wohnungs_register&returnGeometry=false) supplied address checks (28 December 2026 export).
+
+| Postgasse | EGID | Survey ID prefix | Ground | Roof interpretation |
+| --- | --- | --- | --- | --- |
+| 36 | 1346371 | 209B57C | 563.8 | Unequal pitches over a timber upper floor |
+| 38 | 1346372 | CCDBF3E | 564.4 | Tall transverse gable and low flat entrance wing |
+| 40 | 1346373 | 6916CD1 | 564.6 | Clay cross-gable and recessed porch |
+| 45 | 1346366 | DD6F12A | 564.4 | Long river-parallel ridge and rooflights |
+| 47 | 1346367 | 50D6E79 | 564.1 | Three shed dormers and a solar array |
+| 49 | 1346368 | 3CF52B9 | 564.2 | Short gable with a flat-roofed offset wing |
+
+Original CC0 models dated to the survey. Overhangs are simplified, especially at 40. Façade colours, openings, balconies, chimney details and roof finishes are inferred. Paths between buildings and spaces beneath balconies remain open. No interiors or terrain are included.
