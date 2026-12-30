@@ -6,7 +6,7 @@
 
 ## Contents
 
-- **150 features** with 169 CC0-1.0 GLB models, including two shopfront claims. Seven more models are in the Zürich expansion below.
+- **157 features** with 176 CC0-1.0 GLB models and two shopfront claims.
 - **Basel and Bettingen** — seven Roche campus buildings along Grenzacherstrasse and the St. Chrischona transmitter
 - **Bern and the Gurten** — Zytglogge, the adjoining Kramgasse arcades at 71–87 and the Gurten lookout
 - **Geneva** — Broken Chair, Jet d’Eau and the Eaux-Vives waterfront with jetties, crossings, marina, lighthouse and seasonal baths
@@ -14,7 +14,7 @@
 - **Lucerne** — Kapellbrücke, Wasserturm and four Rathausquai buildings
 - **Lausanne** — Tour de Sauvabelin, Bel-Air Métropole and the Rue de Genève frontage in the Flon
 - **Mountain sites** — Hotel Pilatus-Kulm, Rigi Kulm and Säntis transmitters, Niesen lookout and the Sphinx Observatory at Jungfraujoch. The map engine supplies the terrain.
-- **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB (historic station and steel train shed), Europaallee (promenade and 17 models across Baufelder A–H), Chinagarten Zürich (gates, pavilions, Wasserpalais, galleries, bridges, rockery and garden walls), Stadion Letzigrund (roof, stands, floodlights, eight-lane track and football pitch), Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
+- **Zürich** (`ch/zh/zurich/`): Prime Tower, five Maagplatz neighbours, Uetliberg transmitter, Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB (historic station and steel train shed), Europaallee (promenade and 17 models across Baufelder A–H), Chinagarten Zürich (gates, pavilions, Wasserpalais, galleries, bridges, rockery and garden walls), Stadion Letzigrund (roof, stands, floodlights, eight-lane track and football pitch), Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
 - **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
 - **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
 - **Pools, pitches, beaches, moorings and promenades** (`site` in `features.jsonl`): how each is laid out, with lamps, planting, boats and furniture. Lugano, Paradiso, Bissone, Freibad Letzigraben, Europaallee and the Chinagarten. Their models are in `models/shared` and `models/ch/*/props`
@@ -23,10 +23,6 @@
 ## Updates
 
 [many.town](https://github.com/denysvitali/many-town) follows the package on `main`. To check what its importer sees, run `many-town unpack` on a repository archive with a top-level folder, then `many-town check` on the unpacked directory.
-
-### Zürich expansion
-
-The preview includes Prime Tower, its five Maagplatz neighbours and the Uetliberg transmitter. These seven features lie outside the current `bbox:ch-zurich` in the engine’s `decisions.toml`. The importer skips `expansion/` so the remaining cities can build. Once the upstream bounds include both sites, move the GLBs from `expansion/models/ch/zh/zurich/` to `models/ch/zh/zurich/`, append `expansion/features.jsonl` to the root feature file and remove the expansion directory. Check the combined package and run `many-town plan` before publication.
 
 ## Credit
 
