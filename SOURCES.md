@@ -53,3 +53,10 @@ The terrain comes from many.town. These four models use ground placement. [SWISS
 - [Säntis](https://map.geo.admin.ch/#/map?center=2744127,1234912&z=12&bgLayer=ch.swisstopo.swissimage) uses the [mast height and end diameters](https://de.wikipedia.org/wiki/Sender_S%C3%A4ntis). Only the transmitter is modelled.
 - [Jungfraujoch](https://map.geo.admin.ch/#/map?center=2641910,1155282&z=12&bgLayer=ch.swisstopo.swissimage) depicts the [Sphinx Observatory](https://de.wikipedia.org/wiki/Sphinx-Observatorium). The domes and window bays are inferred. The surrounding terrace and cliff are excluded.
 - [Niesen Kulm](https://map.geo.admin.ch/#/map?center=2616360,1166129&z=12&bgLayer=ch.swisstopo.swissimage) follows the triangular summit lookout above Lake Thun. The supports, railings and panorama tables are schematic.
+
+## Genève — Jet d’Eau and Broken Chair
+
+- [Jet d’Eau](https://www.openstreetmap.org/node/60018172) follows [SIG](https://ww2.sig-ge.ch/a-propos-de-sig/nous-connaitre/sites_expositions/jet_deau) for the 140 m jet and eight rotunda lights. [SWISSIMAGE](https://map.geo.admin.ch/#/map?center=2501001,1118136&z=13&bgLayer=ch.swisstopo.swissimage) informed the platform and nozzle layout. The [swisstopo height service](https://api3.geo.admin.ch/rest/services/height?easting=2501000.71&northing=1118136.26) gives 372.4 m at the anchor. Spray is static and fittings are approximate.
+- [Broken Chair](https://www.openstreetmap.org/node/846279674) uses [Handicap International’s photographs and 12 m height](https://www.handicap-international.ch/en/broken-chair) for Daniel Berset’s sculpture. [SWISSIMAGE](https://map.geo.admin.ch/#/map?center=2499714,1119872&z=13&bgLayer=ch.swisstopo.swissimage) informed the alignment facing the Palais des Nations. Timber proportions and splinters are interpretations.
+
+Positions © OpenStreetMap contributors. Aerial imagery and elevation © swisstopo.
