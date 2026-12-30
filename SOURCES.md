@@ -286,3 +286,7 @@ The eight models use edited building and roof surfaces from [swissBUILDINGS3D 3.
 - [Claraturm](https://commons.wikimedia.org/wiki/Category:Claraturm) includes its low wing, bronze-coloured frames and glazed bays.
 
 The authored façades, ground offsets, glazing, finishes and canopy supports are estimates. Entrances have closed doors. The CC0 dedication applies to authored work. The underlying survey and map data retain the terms listed in the README.
+
+## Zürich · Europaallee bicycle entrance
+
+The [City of Zürich](https://www.stadt-zuerich.ch/misc/de/mitteilungsarchiv/medienmitteilungen/2017/09/170919a.html) identifies the Europaallee entrance to Velostation Europaplatz as a bicycle pushing ramp. The model replaces the [mapped stairway](https://www.openstreetmap.org/way/526215139) with 30 treads and side channels. The [2024 swissSURFACE3D scan, 2682-1248](https://data.geo.admin.ch/ch.swisstopo.swisssurface3d/swisssurface3d_2024_2682-1248/swisssurface3d_2024_2682-1248_2056_5728.copc.laz) (© swisstopo) shows a drop from approximately 408.63 to 404.09 m LN02 and guard tops near 409.77 m. The model allows for the raised paving layer. Its level apron bridges the terrain grid’s rounded shoulders. Apron extent, finish, rail details and bicycle sign are inferred. The model ends at the lower landing.
