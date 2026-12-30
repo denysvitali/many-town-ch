@@ -159,3 +159,20 @@ Names are descriptive. Façade rhythms, colours, arch clearances, wall finishes 
 The five square-facing houses follow the street line, party walls and ridge heights of [swissBUILDINGS3D 1047-43, 2024](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-43/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip). Placement was checked against the [official building addresses](https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Basel%20M%C3%BCnsterplatz%2016&type=locations&origins=address&sr=2056) with [ground heights](https://api3.geo.admin.ch/rest/services/height?easting=2611488.7&northing=1267314.0) at those points (© swisstopo). Outlines cover the front range only, excluding rear courtyard wings.
 
 Tilman2007’s May 2023 views of [No. 14](https://commons.wikimedia.org/wiki/File:M%C3%BCnsterplatz_14_Basel_20230531_0103.jpg), [Nos. 15–17](https://commons.wikimedia.org/wiki/File:Schl%C3%BCsselberg_14,_Schule_auf_der_Burg,_M%C3%BCnsterplatz_15,_16,_17_Basel_20230531_0005.jpg) and [No. 18](https://commons.wikimedia.org/wiki/File:M%C3%BCnsterplatz_18_Basel_20230531_0127.jpg) informed the shutters, portal surrounds, dormers and hipped end. The rear elevations, decorative details and through route behind the arch at No. 16 are inferred. No photographs are embedded.
+
+## Fribourg, Grand-Rue 66–58
+
+Eight adjoining houses follow [swissBUILDINGS3D 3.0 sheet 1185-43](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2023_1185-43/swissbuildings3d_3_0_2023_1185-43_2056_5728.citygml.zip) (© swisstopo, June 2023). Ground polygons, lowest LN02 levels and roof sections informed the individual models. The outlines simplify small offsets and resolve the overlap at the party wall of 64 and 63.
+
+| Grand-Rue | Survey ID prefix | OpenStreetMap way |
+| --- | --- | --- |
+| 66 | 05286C30 | [672306158](https://www.openstreetmap.org/way/672306158) |
+| 65 | 8A08CBD4 | [672306157](https://www.openstreetmap.org/way/672306157) |
+| 64 | BE9FD2D5 | [672306156](https://www.openstreetmap.org/way/672306156) |
+| 63 | 0EE10922 | [672306155](https://www.openstreetmap.org/way/672306155) |
+| 61 | 0C88186E | [672306154](https://www.openstreetmap.org/way/672306154) |
+| 60 | F257F196 | [672306153](https://www.openstreetmap.org/way/672306153) |
+| 59 | C02F1BCF | [672306152](https://www.openstreetmap.org/way/672306152) |
+| 58 | C8256448 | [672306159](https://www.openstreetmap.org/way/672306159) |
+
+Addresses and independent placement checks use © OpenStreetMap contributors (ODbL, survey tags dated 3 April 2016). [JoachimKohler-HB’s street view of 3 April 2019](https://commons.wikimedia.org/wiki/File:Fribourg_-_Grand-Rue.jpg) informed the deep eaves, window groupings, arched heads and pediment beyond [La Schweizerhalle at 67](https://la-schweizerhalle.ch/). The photograph was a visual reference only. Finishes, recessed entries, glazing, ironwork, dormers, chimney stacks and rear elevations are inferred. Rear additions share simplified roof slopes. Entry recesses end at doors.
