@@ -31,7 +31,7 @@ GLBs use glTF metallic-roughness shading. Clear shop windows have sharp highligh
 
 [many.town](https://github.com/denysvitali/many-town) follows the package on `main`. To check what its importer sees, run `many-town unpack` on a repository archive with a top-level folder, then `many-town check` on the unpacked directory.
 
-The map engine builds the sidewalks around landmarks. If paving rises into a shopfront or forms a spike, [scan the published tiles with `map-builder paving`](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#checking-pavement-peaks) and compare the peak with nearby ground returns in swissSURFACE3D.
+The map engine builds the sidewalks around landmarks. [Scan the published tiles](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#checking-pavement-peaks-and-slopes) with `map-builder paving` for spikes or `map-builder paving slopes` for ramps against shopfronts. Compare heights across the whole sidewalk with nearby ground returns in swissSURFACE3D.
 
 ## Credit
 
