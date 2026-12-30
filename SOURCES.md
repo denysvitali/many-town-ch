@@ -95,3 +95,10 @@ Footprints, orientation, LN02 ground points and roof dimensions follow [swissBUI
 - [Schloss Schadau](https://commons.wikimedia.org/wiki/File:Schloss_Schadau_am_Thunersee.jpg) (B987152E) includes the [lake façade](https://commons.wikimedia.org/wiki/File:Schloss_Schadau_1.jpg), veranda, balconies, gables and slate spires.
 
 Both models are original interpretations. Openings, colours, finials and ornamental details are approximate.
+
+## Lausanne
+
+Both models use roof centres from [swissBUILDINGS3D 3.0, sheet 1243-14 (2020, © swisstopo)](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-14/swissbuildings3d_3_0_2020_1243-14_2056_5728.gdb.zip), checked against [SWISSIMAGE](https://map.geo.admin.ch/#/map?lang=en&center=2538619,1154088&z=12&bgLayer=ch.swisstopo.swissimage&topic=ech). Outlines follow the modelled portions.
+
+- [Tour de Sauvabelin](https://fr.wikipedia.org/wiki/Tour_de_Sauvabelin) follows the published 19 m foundation, twin 151-step flights, 30.2 m deck and 35.2 m roof. The 670 m base follows the published deck elevation. Timber spacing, stair pitch and railing details approximate the photographs.
+- [Tour Bel-Air](https://fr.wikipedia.org/wiki/Tour_Bel-Air) covers the tower and entrance block facing Place Bel-Air, excluding the long western wings of the [Métropole complex](https://www.espazium.ch/fr/actualites/structure-de-la-tour-bel-air). The survey sets the orientation and crown height above [Rue de Genève](https://api3.geo.admin.ch/rest/services/height?easting=2537865&northing=1152601). Windows, blinds and portico details interpret the photographs.
