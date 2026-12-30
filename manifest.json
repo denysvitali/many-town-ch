@@ -40,6 +40,13 @@
       "url": "https://www.swisstopo.admin.ch/en/height-model-swisssurface3d",
       "licence": "LicenseRef-swisstopo-OGD",
       "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
+    },
+    {
+      "id": "swissimage",
+      "name": "swisstopo SWISSIMAGE",
+      "url": "https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10",
+      "licence": "LicenseRef-swisstopo-OGD",
+      "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
     }
   ]
 }
