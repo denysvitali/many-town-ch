@@ -6,8 +6,8 @@
 
 ## Contents
 
-- **56 features** with 77 CC0-1.0 GLB models (469,647 triangles, 22 MB), and 2 shopfront claims
-- **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, tracks to 100 m beyond, two platforms with roofs, retaining walls; shape measured, piers and details inferred)
+- **55 features** with 76 CC0-1.0 GLB models, and 2 shopfront claims
+- **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
 - **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
 - **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
 - **Pools, pitches, beaches, moorings and promenades** (`site` in `features.jsonl`): how each is laid out, with lamps, planting, boats and furniture. Lugano, Paradiso, Bissone and the Freibad Letzigraben. Their models are in `models/shared` and `models/ch/*/props`
@@ -23,6 +23,8 @@ many.town follows `main`: whatever is pushed here is on the map after its next b
 - **Repository:** [https://github.com/denysvitali/many-town-ch/](https://github.com/denysvitali/many-town-ch/)
 
 ## Sources & Licences
+
+What each place follows is in [SOURCES.md](SOURCES.md).
 
 | Source | Licence | Notes |
 | --- | --- | --- |
