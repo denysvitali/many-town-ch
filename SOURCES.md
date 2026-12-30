@@ -148,3 +148,8 @@ Eleven additions around the keep use [swissBUILDINGS3D 3.0, sheet 1207-23](https
 - Gallery 0772A1, garden house EA89E4, tower house A2EBF3, eastern house D2B2BE, garden pavilion 779B57 and walls 6F8B5B, 7B7E61 and 75AEF4. The [oblique view from the south](https://commons.wikimedia.org/wiki/File:SchlossThun_6385.jpg) shows the timber gallery, roof forms and pavilion annex.
 
 Names are descriptive. Façade rhythms, colours, arch clearances, wall finishes and less visible elevations are interpretations. The photographs are visual references only.
+
+## Bern · Kramgasse 69–61 and Finstergässchen
+
+- [OpenStreetMap](https://www.openstreetmap.org/#map=20/46.94781/7.44915) supplies the five footprints, addresses and [Finstergässchen passage](https://www.openstreetmap.org/way/686055433) through number 65. Street levels, roof sections and lower rear wings approximate [swissSURFACE3D Raster 2600-1199](https://data.geo.admin.ch/ch.swisstopo.swisssurface3d-raster/swisssurface3d-raster_2023_2600-1199/swisssurface3d-raster_2023_2600-1199_0.5_2056_5728.tif) (2023, © swisstopo).
+- The [Kirchberger-Haus photograph](https://commons.wikimedia.org/wiki/File:Bern_Kirchbergerhaus-2.jpg) informs the six bays, pilasters, shield, ironwork and striped soffit. The [1949 shopfront at 63](https://commons.wikimedia.org/wiki/File:Stadtarchiv-Bern_SAB_1038_16_5_332-Kramgasse_63_08.05.1949.jpg) and [Kramgasse streetscape](https://commons.wikimedia.org/wiki/File:Kramgasse,_Bern_1.jpg) inform recessed glazing and detailing. Shop layouts, dormers, passage widths and finishes are interpretations.
