@@ -67,3 +67,10 @@ Positions © OpenStreetMap contributors. Aerial imagery and elevation © swissto
 - [Fernsehturm St. Chrischona](https://de.wikipedia.org/wiki/Fernsehturm_St._Chrischona) uses the mast centre and gallery dimensions from [swissBUILDINGS3D 1047-42, 2021](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-42/swissbuildings3d_3_0_2021_1047-42_2056_5728.citygml.zip). The tripod, southern solar array, northern reservoir and dishes are simplified. The mast reaches 250.57 m above the [ground reference](https://api3.geo.admin.ch/rest/services/height?easting=2618695&northing=1269038).
 
 Survey and elevations © swisstopo. Both outlines are simplified projections of the original models.
+
+## Lucerne and Pilatus Kulm
+
+- [Wasserturm](https://www.openstreetmap.org/way/35862663) uses the roof centre and eaves from [swissBUILDINGS3D 1150-41](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-41/swissbuildings3d_3_0_2024_1150-41_2056_5728.citygml.zip). The regularized octagon follows the [Artillerieverein’s 39 m perimeter and 34.5 m height](https://www.avluzern.ch/images/turm/2021_Wasserturm-Informationen.pdf#page=3). The 433 m waterline is approximate. Stonework, timber gallery and roof details interpret [this view from the Reuss](https://commons.wikimedia.org/wiki/File:Kapellenbr%C3%BCcke_Luzern.jpg).
+- [Hotel Pilatus-Kulm](https://pilatus.ch/en/hotels/hotel-pilatus-kulm) in Alpnach uses [way 38314865](https://www.openstreetmap.org/way/38314865) for the outline and [swissBUILDINGS3D 1170-12](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1170-12/swissbuildings3d_3_0_2024_1170-12_2056_5728.citygml.zip) for the angled wings, stepped roof heights and lower base. Windows, veranda, entrance and finishes are inferred from the hotel’s aerial view.
+
+Both sheets © swisstopo (2024), LV95 / LN02. Map data © OpenStreetMap contributors.
