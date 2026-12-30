@@ -2,6 +2,17 @@
 
 What each place in this package follows, beside the licences in [README.md](README.md). Photographs were looked at to learn what a building looks like. None of them is in the package.
 
+## Motorway service areas
+
+The [Swiss national road service-area list](https://de.wikipedia.org/wiki/Liste_der_Rastst%C3%A4tten_im_Nationalstrassennetz_der_Schweiz) guided coverage. The 37 Swiss locations below exclude the closed Walensee site and Basel-Weil in Germany. The models cover the main restaurant or shop buildings, including separate directional buildings where mapped. Parking, picnic-only stops, pumps and detached fuel canopies are outside this set.
+
+- A1 and A2 include La Côte, Bavois, Rose de la Broye, Grauholz, Deitingen, Gunzgen, Kölliken, Würenlos, Kemptthal, Forrenberg, Thurau, St. Margrethen, Pratteln, Luzern-Neuenkirch, Gotthard, Stalvedro, San Gottardo Sud, Bellinzona Nord and Sud, and Coldrerio.
+- A3 through A14 add Herrlisberg, Fuchsberg, Glarnerland, Bergsboden, Weinland, Knonaueramt, Pieterlen, Münsingen, Lavaux, Le Chablais, Relais du Grand St-Bernard, La Gruyère, Rheintal, Heidiland, Viamala Thusis, Campagnola and St. Katharina.
+
+Building rings and lane positions follow the [Swiss OSM extract](https://download.geofabrik.de/europe/switzerland.html) of 29 December 2026. Rheintal West uses a simplified surveyed ground ring and matches by outline. For 46 models, [swissBUILDINGS3D 3.0](https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissbuildings3d_3_0) informs the roof geometry or elevations. The others have inferred roofs. The [swisstopo height service](https://api3.geo.admin.ch/rest/services/height?easting=2619739&northing=1264108&sr=2056) supplies terrain references (© swisstopo). The three bridge buildings and Lully use LN02 anchors.
+
+Facades, entries, support positions and finishes are interpretations. The yellow-orange panels and oval windows at [Pratteln](https://architekturbasel.ch/autobahnraststaette-pratteln-baselbieter-baukultur-21) and timber and glazing at [Gotthard](https://www.gotthardraststaette.ch/fileadmin/dateien/infrastruktur/Gotthard_Raststaette_Factsheet_Architektur_DE.pdf) follow architectural descriptions.
+
 ## Buildings
 
 - Stadion Letzigrund follows the [OSM roof rings](https://www.openstreetmap.org/relation/2249574) and [pitch](https://www.openstreetmap.org/way/168927595). Roof slopes approximate swissBUILDINGS3D sheet 1091-14 (2025, © swisstopo). The infield sits about 45 cm above the [terrain sample](https://api3.geo.admin.ch/rest/services/height?easting=2680431&northing=1248534) to keep the track visible. The [stadium specifications](https://stadionletzigrund.com/en/stadion-letzigrund/fact-figures/) and [steel construction drawings](https://www.szs.ch/wp-content/uploads/2017/08/2007-03-04_1_d_Stadion-Letzigrund-Z%C3%BCrich.pdf#page=4) inform the eight lanes, 31 trusses and leaning floodlight masts. Seating, supports, solar panels and colours are interpretations from those references and [SWISSIMAGE](https://map.geo.admin.ch/#/map?lang=en&center=2680431,1248534&z=12&bgLayer=ch.swisstopo.swissimage&topic=ech).

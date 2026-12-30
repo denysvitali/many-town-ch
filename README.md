@@ -6,7 +6,8 @@
 
 ## Contents
 
-- **256 features** with 275 CC0-1.0 GLB models and two shopfront claims.
+- **314 features** with 333 CC0-1.0 GLB models and two shopfront claims.
+- **Motorway service areas** — 58 models at 37 locations, including the shopping bridges at Pratteln, Würenlos and Knonaueramt, both Gotthard restaurants and the cantilever over the Lully ramp. [Coverage and sources](SOURCES.md#motorway-service-areas)
 - **Basel and Bettingen** — Claraplatz and Untere Rebgasse, Claraturm, Neue Halle at Messeplatz, Messeturm, Badischer Bahnhof, Münsterplatz 14–18, seven Roche campus buildings along Grenzacherstrasse and the St. Chrischona transmitter
 - **Bern and the Gurten** — Zytglogge, the adjoining Kramgasse arcades at 61–87 and the Gurten lookout
 - **Geneva** — Quai des Bergues 23–31, Broken Chair, Jet d’Eau and the Eaux-Vives waterfront with jetties, crossings, marina, lighthouse and seasonal baths
@@ -49,4 +50,4 @@ What each place follows is in [SOURCES.md](SOURCES.md).
 | [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2020–2025), LN02 elevations (`© swisstopo`) |
 | [swisstopo swissSURFACE3D](https://www.swisstopo.admin.ch/en/height-model-swisssurface3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Ground and canopy references in Zürich (2024), measured canopy heights in Lugano, platforms, roofs and track levels of Zürich Saalsporthalle (2018, 2024); roofs, spires and heights of the churches, Helmhaus, Rathaus and Opernhaus in Zürich (2024) (`© swisstopo`) |
 | [SWISSIMAGE](https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Aerial reference for placement, orientation and site layouts (© swisstopo) |
-| [swisstopo swissALTI3D](https://www.swisstopo.admin.ch/en/height-model-swissalti3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Kleinbasel ground references (2025, © swisstopo) |
+| [swisstopo swissALTI3D](https://www.swisstopo.admin.ch/en/height-model-swissalti3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Kleinbasel ground references and service-area terrain elevations (© swisstopo) |
