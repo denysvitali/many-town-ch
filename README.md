@@ -1,12 +1,19 @@
 # many-town-ch
 
-3D landmark package for Switzerland (Zürich, Lugano, Paradiso, and Bissone) for [many.town](https://many.town).
+3D landmark package for Switzerland for [many.town](https://many.town).
 
 ![Landmark previews](preview.png)
 
 ## Contents
 
-- **87 features** with 106 CC0-1.0 GLB models, and 2 shopfront claims
+- **150 features** with 169 CC0-1.0 GLB models, including two shopfront claims. Seven more models are in the Zürich expansion below.
+- **Basel and Bettingen** — seven Roche campus buildings along Grenzacherstrasse and the St. Chrischona transmitter
+- **Bern and the Gurten** — Zytglogge, the adjoining Kramgasse arcades at 71–87 and the Gurten lookout
+- **Geneva** — Broken Chair, Jet d’Eau and the Eaux-Vives waterfront with jetties, crossings, marina, lighthouse and seasonal baths
+- **Thun** — Schloss Schadau and Schloss Thun with its neighbouring Schlossberg buildings, courtyard passages and garden walls
+- **Lucerne** — Kapellbrücke, Wasserturm and four Rathausquai buildings
+- **Lausanne** — Tour de Sauvabelin, Bel-Air Métropole and the Rue de Genève frontage in the Flon
+- **Mountain sites** — Hotel Pilatus-Kulm, Rigi Kulm and Säntis transmitters, Niesen lookout and the Sphinx Observatory at Jungfraujoch. The map engine supplies the terrain.
 - **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB (historic station and steel train shed), Europaallee (promenade and 17 models across Baufelder A–H), Chinagarten Zürich (gates, pavilions, Wasserpalais, galleries, bridges, rockery and garden walls), Stadion Letzigrund (roof, stands, floodlights, eight-lane track and football pitch), Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
 - **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
 - **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
@@ -15,7 +22,11 @@
 
 ## Updates
 
-many.town follows `main`: whatever is pushed here is on the map after its next build. Check a change first with `many-town check` from [denysvitali/many-town](https://github.com/denysvitali/many-town).
+[many.town](https://github.com/denysvitali/many-town) follows the package on `main`. To check what its importer sees, run `many-town unpack` on a repository archive with a top-level folder, then `many-town check` on the unpacked directory.
+
+### Zürich expansion
+
+The preview includes Prime Tower, its five Maagplatz neighbours and the Uetliberg transmitter. These seven features lie outside the current `bbox:ch-zurich` in the engine’s `decisions.toml`. The importer skips `expansion/` so the remaining cities can build. Once the upstream bounds include both sites, move the GLBs from `expansion/models/ch/zh/zurich/` to `models/ch/zh/zurich/`, append `expansion/features.jsonl` to the root feature file and remove the expansion directory. Check the combined package and run `many-town plan` before publication.
 
 ## Credit
 
@@ -30,5 +41,6 @@ What each place follows is in [SOURCES.md](SOURCES.md).
 | --- | --- | --- |
 | [many-town-ch](https://github.com/denysvitali/many-town-ch/) (Denys Vitali) | `CC0-1.0` | Authored 3D landmark models and architectural interpretations |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | `ODbL-1.0` | Building footprints, courtyard rings, station and track layout, and OSM way/relation/node IDs (2026-12-29 to 2026-12-30) |
-| [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2024/2025), LN02 elevations (`© swisstopo`) |
+| [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2020, 2021, 2024, 2025), LN02 elevations (`© swisstopo`) |
 | [swisstopo swissSURFACE3D](https://www.swisstopo.admin.ch/en/height-model-swisssurface3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Measured canopy heights in Lugano; platforms, roofs and track levels of Zürich Saalsporthalle (2018, 2024); roofs, spires and heights of the churches, Helmhaus, Rathaus and Opernhaus in Zürich (2024) (`© swisstopo`) |
+| [SWISSIMAGE](https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Aerial reference for placement, orientation and site layouts (© swisstopo) |
