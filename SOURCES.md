@@ -79,3 +79,10 @@ Both sheets © swisstopo (2024), LV95 / LN02. Map data © OpenStreetMap contribu
 
 - [Zytglogge](https://www.openstreetmap.org/way/39374439) follows the mapped gate and southeast stair turret. The [architectural description and photographs](https://en.wikipedia.org/wiki/Zytglogge#Exterior) inform the 24 m eaves, 54.5 m overall height, dials and copper lantern. The figures and astronomical dial are simplified and the west fresco is omitted.
 - [Gurtenturm, Köniz](https://www.openstreetmap.org/way/92420402) uses the mapped circular footprint. [Lignum, pp. 34–35](https://www.lignum.ch/files/images/Downloads_deutsch/18_Ingenieurholzbauten.pdf#page=36) gives the 6.58 m diameter, twelve radial timber supports, 22 m deck and 25.5 m height. The spiral uses [Gurtenpark’s 121 steps](https://www.gurtenpark.ch/de-ch/freizeit/aussichtsturm) (OSM lists 122). Bracing, stair alignment and finishes are approximate.
+
+## Zürich skyline
+
+Placement and simplified roof outlines use 2025 swissBUILDINGS3D 3.0 © swisstopo, converted from LV95 to true north. Both original models use local ground level.
+
+- Prime Tower uses the eight corners on [sheet 1091-23](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-23/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip). The 126 m height and stepped cantilevers follow [Gigon/Guyer’s plans and sections](https://www.gigon-guyer.ch/de/project/prime-tower-annexbauten/). Glazing tones, entrances and roof equipment interpret the [exterior](https://commons.wikimedia.org/wiki/File:Zurich_Prime_Tower.jpg).
+- Fernsehturm Uetliberg uses the cabin centre and radius on [sheet 1091-32](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-32/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip). The three ribs, flared cabin and 186.7 m assembly follow the [technical description](https://de.wikipedia.org/wiki/Fernsehturm_Uetliberg). Galleries, aerials and warning bands are estimates from the [tower photograph](https://commons.wikimedia.org/wiki/File:Zuerich_Uetliberg_Sendeturm.jpg).
