@@ -74,3 +74,8 @@ Survey and elevations © swisstopo. Both outlines are simplified projections of 
 - [Hotel Pilatus-Kulm](https://pilatus.ch/en/hotels/hotel-pilatus-kulm) in Alpnach uses [way 38314865](https://www.openstreetmap.org/way/38314865) for the outline and [swissBUILDINGS3D 1170-12](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1170-12/swissbuildings3d_3_0_2024_1170-12_2056_5728.citygml.zip) for the angled wings, stepped roof heights and lower base. Windows, veranda, entrance and finishes are inferred from the hotel’s aerial view.
 
 Both sheets © swisstopo (2024), LV95 / LN02. Map data © OpenStreetMap contributors.
+
+## Bern and the Gurten
+
+- [Zytglogge](https://www.openstreetmap.org/way/39374439) follows the mapped gate and southeast stair turret. The [architectural description and photographs](https://en.wikipedia.org/wiki/Zytglogge#Exterior) inform the 24 m eaves, 54.5 m overall height, dials and copper lantern. The figures and astronomical dial are simplified and the west fresco is omitted.
+- [Gurtenturm, Köniz](https://www.openstreetmap.org/way/92420402) uses the mapped circular footprint. [Lignum, pp. 34–35](https://www.lignum.ch/files/images/Downloads_deutsch/18_Ingenieurholzbauten.pdf#page=36) gives the 6.58 m diameter, twelve radial timber supports, 22 m deck and 25.5 m height. The spiral uses [Gurtenpark’s 121 steps](https://www.gurtenpark.ch/de-ch/freizeit/aussichtsturm) (OSM lists 122). Bracing, stair alignment and finishes are approximate.
