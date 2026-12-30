@@ -11,6 +11,12 @@ What each place in this package follows, beside the licences in [README.md](READ
 
 - Centro Esposizioni Lugano joins five footprints to match the [seven exhibition halls](https://luganoconventions.com/it/strutture/centro-esposizioni#planimetry). The roof heights and vaults come from sheet 1353-21 (2024). The [Conza pavilion](https://luganoconventions.com/it/strutture/centro-esposizioni#photogallery) faces [Viale Castagnola](https://ingegnerispp.ch/portfolio/riqualifica-viale-castagnola-e-viale-dei-faggi/) and the main [MAC 1 entrance](https://luganoconventions.com/it/strutture/centro-esposizioni/mac-1) faces the forecourt on the other side.
 
+## Zürich HB, Europaallee and Chinagarten
+
+- The [Perronhalle](https://www.ost.ch/fileadmin/dateiliste/97_daten/abstracts/b_d.decourten_f_2013.pdf) extends the historic station west over the tracks. The 22 steel frames and seven spans follow the structural study. Roof widths and levels draw on [swissBUILDINGS3D sheet 1091-23](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-23/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip) (2025, © swisstopo). Glazing, bracing, signs and side canopies are interpretations. The map supplies rails and platforms.
+- Europaallee covers Baufelder A–H. Building footprints, parts, street alignment and lamp locations follow [OpenStreetMap](https://www.openstreetmap.org/#map=18/47.3784/8.5330). Roof levels draw on sheets 1091-23 and 1091-41 (2025). The stepped blocks and façade materials draw on [Anliker](https://www.anliker.ch/referenzen/hochbau/referenz-hochbau-emmenbruecke-europaallee-zuerich) and [PORR](https://www.worldofporr.com/1752020/stadtquartier-europaallee-zuerich-hauptbahnhof). Windows, cladding, roof equipment, paving finish and promenade widths are estimates.
+- The [city’s Chinagarten guide and plan](https://www.stadt-zuerich.ch/content/dam/web/de/stadtleben/sport-und-erholung/dokumente/parkanlagen/chinagarten-deutsch.pdf) informed the gilded roofs, island pavilion, double hexagonal roof, square pavilion, galleries, water palace, gates, lattice walls and two bridges. [OpenStreetMap](https://www.openstreetmap.org/#map=20/47.35496/8.55195) supplies outlines, the 2.5 m wall height and the rockery location. Roof curves, painted joinery, stones and shrub groups are interpretations. The pond, island, paths and trees come from the map.
+
 ## Promenades
 
 | Site and layout | Reference | Detail |

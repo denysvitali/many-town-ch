@@ -6,11 +6,11 @@
 
 ## Contents
 
-- **55 features** with 76 CC0-1.0 GLB models, and 2 shopfront claims
-- **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB, Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
+- **85 features** with 104 CC0-1.0 GLB models, and 2 shopfront claims
+- **Zürich** (`ch/zh/zurich/`): Fraumünster, Grossmünster, St. Peter, Predigerkirche, Wasserkirche, Helmhaus, Rathaus and Opernhaus (roofs and spires follow the 2024 laser scan, façade details are inferred), Jelmoli (real lettering kept, no AI textures), Landesmuseum Zürich (with courtyard hole), Zürich HB (historic station and steel train shed), Europaallee (promenade and 17 models across Baufelder A–H), Chinagarten Zürich (gates, pavilions, Wasserpalais, galleries, bridges, rockery and garden walls), Freibad Letzigraben (south ticket/changing wing, north changing wing, north entrance canopy, Max Frisch pavilion + terrace stair, stone drinking fountain), Zürich Saalsporthalle station (SZU railway bridge, two platforms with roofs, retaining walls; the map draws the tracks; shape measured, piers and details inferred)
 - **Lugano** (`ch/ti/lugano/`): Viale Carlo Cattaneo lift pavilion, Lugano Centro bus terminal (with swissSURFACE3D canopy height claims), LAC Lugano Arte e Cultura, Centro Esposizioni Lugano (Padiglione Conza), Piscina coperta di Lugano, Lido di Lugano (Via Lido pavilion, entrance ramp, beach arcade/terrace, Via Foce pool house, boat storage, changing cabins), Club Canottieri Lugano, Circolo Velico Lago di Lugano, Porto Bello terrace, Cassarate shipyard & covered slip
 - **Bissone** (`ch/ti/bissone/`): Lido Comunale Bissone entrance/changing rooms and open café
-- **Pools, pitches, beaches, moorings and promenades** (`site` in `features.jsonl`): how each is laid out, with lamps, planting, boats and furniture. Lugano, Paradiso, Bissone and the Freibad Letzigraben. Their models are in `models/shared` and `models/ch/*/props`
+- **Pools, pitches, beaches, moorings and promenades** (`site` in `features.jsonl`): how each is laid out, with lamps, planting, boats and furniture. Lugano, Paradiso, Bissone, Freibad Letzigraben, Europaallee and the Chinagarten. Their models are in `models/shared` and `models/ch/*/props`
 - **Paradiso** (`ch/ti/paradiso/`): 2 Via Geretta commercial shopfront claims (`ground.use`, `wall.colour`)
 
 ## Updates
@@ -29,6 +29,6 @@ What each place follows is in [SOURCES.md](SOURCES.md).
 | Source | Licence | Notes |
 | --- | --- | --- |
 | [many-town-ch](https://github.com/denysvitali/many-town-ch/) (Denys Vitali) | `CC0-1.0` | Authored 3D landmark models and architectural interpretations |
-| [OpenStreetMap](https://www.openstreetmap.org/copyright) | `ODbL-1.0` | Building footprints, courtyard rings, station and track layout, and OSM way/relation/node IDs (2026-12-29) |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | `ODbL-1.0` | Building footprints, courtyard rings, station and track layout, and OSM way/relation/node IDs (2026-12-29 to 2026-12-30) |
 | [swisstopo swissBUILDINGS3D 3.0](https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Surveyed roof and building envelopes (2024/2025), LN02 elevations (`© swisstopo`) |
 | [swisstopo swissSURFACE3D](https://www.swisstopo.admin.ch/en/height-model-swisssurface3d) | [swisstopo Free Geodata Terms of Use](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices) (`LicenseRef-swisstopo-OGD`) | Measured canopy heights in Lugano; platforms, roofs and track levels of Zürich Saalsporthalle (2018, 2024); roofs, spires and heights of the churches, Helmhaus, Rathaus and Opernhaus in Zürich (2024) (`© swisstopo`) |
