@@ -86,3 +86,12 @@ Placement and simplified roof outlines use 2025 swissBUILDINGS3D 3.0 © swisstop
 
 - Prime Tower uses the eight corners on [sheet 1091-23](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-23/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip). The 126 m height and stepped cantilevers follow [Gigon/Guyer’s plans and sections](https://www.gigon-guyer.ch/de/project/prime-tower-annexbauten/). Glazing tones, entrances and roof equipment interpret the [exterior](https://commons.wikimedia.org/wiki/File:Zurich_Prime_Tower.jpg).
 - Fernsehturm Uetliberg uses the cabin centre and radius on [sheet 1091-32](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-32/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip). The three ribs, flared cabin and 186.7 m assembly follow the [technical description](https://de.wikipedia.org/wiki/Fernsehturm_Uetliberg). Galleries, aerials and warning bands are estimates from the [tower photograph](https://commons.wikimedia.org/wiki/File:Zuerich_Uetliberg_Sendeturm.jpg).
+
+## Thun, Bern
+
+Footprints, orientation, LN02 ground points and roof dimensions follow [swissBUILDINGS3D 3.0, sheet 1207-23](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1207-23/swissbuildings3d_3_0_2021_1207-23_2056_5728.citygml.zip) (2021, © swisstopo). The LV95 ground polygons were simplified and transformed to WGS84.
+
+- [Schloss Thun](https://commons.wikimedia.org/wiki/File:SchlossThun.jpg) (F8124400) covers the keep with four round turrets and a steep tiled hip roof. The adjoining court buildings are excluded.
+- [Schloss Schadau](https://commons.wikimedia.org/wiki/File:Schloss_Schadau_am_Thunersee.jpg) (B987152E) includes the [lake façade](https://commons.wikimedia.org/wiki/File:Schloss_Schadau_1.jpg), veranda, balconies, gables and slate spires.
+
+Both models are original interpretations. Openings, colours, finials and ornamental details are approximate.
