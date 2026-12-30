@@ -60,3 +60,10 @@ The terrain comes from many.town. These four models use ground placement. [SWISS
 - [Broken Chair](https://www.openstreetmap.org/node/846279674) uses [Handicap International’s photographs and 12 m height](https://www.handicap-international.ch/en/broken-chair) for Daniel Berset’s sculpture. [SWISSIMAGE](https://map.geo.admin.ch/#/map?center=2499714,1119872&z=13&bgLayer=ch.swisstopo.swissimage) informed the alignment facing the Palais des Nations. Timber proportions and splinters are interpretations.
 
 Positions © OpenStreetMap contributors. Aerial imagery and elevation © swisstopo.
+
+## Basel and Bettingen
+
+- [Roche-Turm (Bau 1)](https://de.wikipedia.org/wiki/Roche-Turm_(Bau_1)) follows the footprint, street alignment and asymmetric setbacks on [swissBUILDINGS3D 1047-43, 2024](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-43/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip). The white bands, blinds, entrance and roof fittings are interpretations. [Ground reference](https://api3.geo.admin.ch/rest/services/height?easting=2612727&northing=1267579).
+- [Fernsehturm St. Chrischona](https://de.wikipedia.org/wiki/Fernsehturm_St._Chrischona) uses the mast centre and gallery dimensions from [swissBUILDINGS3D 1047-42, 2021](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-42/swissbuildings3d_3_0_2021_1047-42_2056_5728.citygml.zip). The tripod, southern solar array, northern reservoir and dishes are simplified. The mast reaches 250.57 m above the [ground reference](https://api3.geo.admin.ch/rest/services/height?easting=2618695&northing=1269038).
+
+Survey and elevations © swisstopo. Both outlines are simplified projections of the original models.
