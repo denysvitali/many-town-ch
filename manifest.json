@@ -47,6 +47,14 @@
       "url": "https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10",
       "licence": "LicenseRef-swisstopo-OGD",
       "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
+    },
+    {
+      "id": "swissalti3d",
+      "name": "swisstopo swissALTI3D",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "licence": "LicenseRef-swisstopo-OGD",
+      "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+      "version": "2025"
     }
   ]
 }

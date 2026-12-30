@@ -276,3 +276,13 @@ The three models use [swissBUILDINGS3D 1047-43, 2024](https://data.geo.admin.ch/
 - [Messeturm](https://commons.wikimedia.org/wiki/File:Basel_-_Messeturm2.jpg) has a 41 × 20 m tower above the square beside an offset 61 × 21 m low wing. The curtain wall follows the [Basel architecture award publication, p. 18](https://www.auszeichnunggutesbauen-bl-bs.ch/wp-content/uploads/2018/06/azgb-broschuere-2008-120dpi.pdf#page=18).
 
 Window divisions, ornament, clock hands and material finishes are visual interpretations.
+
+## Kleinbasel · Claraplatz to Claraturm
+
+The eight models use edited building and roof surfaces from [swissBUILDINGS3D 3.0, 1047-43, 2024](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-43/swissbuildings3d_3_0_2024_1047-43_2056_5728.gdb.zip), checked against [SWISSIMAGE](https://map.geo.admin.ch/#/map?lang=en&center=2611690,1267915&z=12&bgLayer=ch.swisstopo.swissimage) and [swissALTI3D](https://www.swisstopo.admin.ch/en/height-model-swissalti3d) 2 m terrain from 2025 (© swisstopo). The outlines at the square and the kiosk canopy follow [OpenStreetMap](https://www.openstreetmap.org/#map=19/47.56194/7.59371). Individual way IDs appear in the feature records. The tower and annex share one survey outline.
+
+- [Clarakirche](https://commons.wikimedia.org/wiki/Category:Clarakirche_(Basel)) includes pointed windows, entrance portals and a ridge turret. The window tracery and cross are simplified.
+- [Claraplatz 1–3](https://commons.wikimedia.org/wiki/Category:Wohn-_und_Gesch%C3%A4ftshaus_Claraplatz_1%E2%80%933_(Basel)), the kiosk at 7 and Untere Rebgasse 4–6 and 7 form the commercial frontage. The modelled details concentrate on the street sides. Rear and shared walls are largely plain.
+- [Claraturm](https://commons.wikimedia.org/wiki/Category:Claraturm) includes its low wing, bronze-coloured frames and glazed bays.
+
+The authored façades, ground offsets, glazing, finishes and canopy supports are estimates. Entrances have closed doors. The CC0 dedication applies to authored work. The underlying survey and map data retain the terms listed in the README.
