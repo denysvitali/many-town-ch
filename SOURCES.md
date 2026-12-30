@@ -47,7 +47,7 @@ Letzigraben’s [entrance](https://www.badi-info.ch/fotos/schwimmbad/Zuerich-Let
 
 ## Summit landmarks
 
-The terrain comes from many.town. These four models use ground placement. [SWISSIMAGE](https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10) (© swisstopo) informed the locations and plan dimensions. The small fittings, colours and intermediate heights are interpretations.
+The terrain comes from many.town. These four models use ground placement. OpenStreetMap supplies the building outlines for the transmitters and observatory. [SWISSIMAGE](https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10) (© swisstopo) informed the locations and plan dimensions. The small fittings, colours and intermediate heights are interpretations.
 
 - [Rigi Kulm](https://map.geo.admin.ch/#/map?center=2679506,1212256&z=12&bgLayer=ch.swisstopo.swissimage) follows the [tower photographs and dimensions](https://de.wikipedia.org/wiki/Sender_Rigi), including the spiral access, low viewing platform and stacked antenna galleries.
 - [Säntis](https://map.geo.admin.ch/#/map?center=2744127,1234912&z=12&bgLayer=ch.swisstopo.swissimage) uses the [mast height and end diameters](https://de.wikipedia.org/wiki/Sender_S%C3%A4ntis). Only the transmitter is modelled.
