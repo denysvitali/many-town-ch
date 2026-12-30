@@ -188,3 +188,18 @@ The [2022 river view](https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_
 The [five footprints](https://www.openstreetmap.org/#map=19/46.20655/6.14572) and entrance addresses are from © OpenStreetMap contributors. [swissBUILDINGS3D 3.0, sheet 1301-13 (2020)](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-13/swissbuildings3d_3_0_2020_1301-13_2056_5728.gdb.zip) records a single roof across the row (Roof 1879). Its eaves, pitch changes and ridge informed the five adjoining roofs at 395.7, 399.1 and 399.8 m LN02. A shared [374 m quay level](https://api3.geo.admin.ch/rest/services/height?easting=2500171&northing=1118035) keeps the cornices aligned. Dormers, roof lights and metalwork follow [SWISSIMAGE](https://map.geo.admin.ch/#/map?center=2500206,1118057&z=12&bgLayer=ch.swisstopo.swissimage) © swisstopo.
 
 [Patrimoine architectural genevois](https://geneve-archi.ch/index.php/batiments/quai-des-bergues-9-31) and its [2017 photograph](https://geneve-archi.ch/index.php/photos/1288) informed the arched mezzanines, four upper storeys, iron guards and corner masonry. Shopfronts, recessed entrances, awnings, rear elevations and colours are interpretations.
+
+## Zermatt, Hinterdorfstrasse
+
+Six original CC0 models use [swissBUILDINGS3D 3.0, sheet 1348-11](https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1348-11/swissbuildings3d_3_0_2020_1348-11_2056_5728.gdb.zip) (2020 release, © swisstopo). The model observation date comes from the survey records’ June 2012 source fields. LV95 floor centres anchor the walls. Outlines follow the surveyed roof perimeters, including the deep eaves. Ridge offsets, directions and pitches follow individual roof measurements. The [swisstopo height service](https://api3.geo.admin.ch/rest/services/height?easting=2623941&northing=1096639) supplied approximate LN02 ground levels at the following LV95 points.
+
+| Building | Survey UUID prefix | East / north (m) | Ground (m) |
+| --- | --- | --- | --- |
+| Hinterdorfstrasse 5 | 00D7E9 | 2623941 / 1096639 | 1610.5 |
+| Hinterdorfstrasse 7 | 636920 | 2623950 / 1096637 | 1609.7 |
+| Hofspeicher | 0049CA | 2623945 / 1096644 | 1610.6 |
+| Hinterdorfstrasse 17 | D21ED6, western part | 2623958 / 1096635 | 1609.1 |
+| Hinterdorfstrasse 48 | 6EDAF4, northeastern part | 2623933 / 1096632 | 1610.8 |
+| Hinterdorfstrasse 56 | DFE005 | 2623939 / 1096630 | 1610.3 |
+
+[Address search](https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Hinterdorfstrasse%20Zermatt&type=locations&sr=2056), [SWISSIMAGE © swisstopo](https://map.geo.admin.ch/#/map?center=2623945,1096636&z=12&bgLayer=ch.swisstopo.swissimage) and the [cantonal cadastral map](https://map.geo.admin.ch/#/map?center=2623945,1096636&z=12&layers=ch.kantone.cadastralwebmap-farbe) informed address matching and checks of the lane and yard gaps in December 2026. Hofspeicher is a descriptive label for the building behind no. 5. [Zermatt Tourism’s Hinterdorf account](https://zermatt.swiss/en/p/viewpoint-old-part-of-the-village-01tVj000005DpoLIAS) informs the dark timber, stone slab roofs and raised stores. Individual uses, supports, galleries, openings, hardware and colours are inferred.
