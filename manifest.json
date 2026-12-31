@@ -63,6 +63,13 @@
       "licence": "LicenseRef-GIS-ZH-OGD",
       "licence_url": "https://maps.zh.ch/help/index.html",
       "version": "DM01AVZH24"
+    },
+    {
+      "id": "stadt-zh-3d",
+      "name": "Stadt Zürich, Geomatik + Vermessung · 3D-Mesh 2025",
+      "url": "https://data.stadt-zuerich.ch/dataset/geo_3d_mesh_2025_stadt_zuerich",
+      "licence": "CC0-1.0",
+      "version": "2025"
     }
   ]
 }
