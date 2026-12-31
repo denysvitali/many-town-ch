@@ -24,7 +24,7 @@
       "name": "OpenStreetMap",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL-1.0",
-      "version": "2026-12-29 to 2026-12-30"
+      "version": "2026-12-26 to 2026-12-31"
     },
     {
       "id": "swissbuildings3d",
@@ -55,6 +55,14 @@
       "licence": "LicenseRef-swisstopo-OGD",
       "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
       "version": "2025"
+    },
+    {
+      "id": "av-zh",
+      "name": "Amtliche Vermessung · Einzelobjekte (© GIS-ZH, Kanton Zürich)",
+      "url": "https://geolion.zh.ch/geodatensatz/3134",
+      "licence": "LicenseRef-GIS-ZH-OGD",
+      "licence_url": "https://maps.zh.ch/help/index.html",
+      "version": "DM01AVZH24"
     }
   ]
 }
