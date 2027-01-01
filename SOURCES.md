@@ -1,6 +1,10 @@
 # Where the facts are from
 
-What each place in this package follows, beside the licences in [README.md](README.md). Photographs were looked at to learn what a building looks like. None of them is in the package.
+What each place in this package follows, beside the licences in [README.md](README.md). Photographs of buildings serve as references only.
+
+## Zürich · Grossmünster
+
+The walls and towers use coursed sandstone, with finer grain on the carved trim. Tile rows follow each roof slope. Sheet seams and door planks are procedural. The scale, joints and weathering are estimates. The embedded colour maps use [CC0 surface scans from Poly Haven](https://polyhaven.com/license) by Charlotte Baglioni ([Stone Tile Wall](https://polyhaven.com/a/stone_tile_wall)), Rob Tuytel ([Sandstone Cracks](https://polyhaven.com/a/sandstone_cracks)) and Amal Kumar ([Clay Roof Tiles 03](https://polyhaven.com/a/clay_roof_tiles_03)).
 
 ## Motorway service areas
 

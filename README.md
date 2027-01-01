@@ -46,6 +46,8 @@ Select a landmark to open its view on the published map. The [models](models/ch/
 
 ## Materials
 
+[Grossmünster](models/ch/zh/zurich/grossmuenster.glb) includes five embedded colour maps for sandstone walls, carved trim, clay tiles, sheet metal and wooden doors. See [surface sources](SOURCES.md#zürich--grossmünster).
+
 GLBs use glTF metallic-roughness shading. Clear shop windows have sharp highlights, frosted glass diffuses them, and oxidized copper has a duller finish than bare metal. The finish estimates describe dry surfaces in daylight. Windows use opaque glazing where there is no interior. The map importer uses the material name and colour to choose a shared shader, so reflections can differ from those in a glTF viewer.
 
 ## Updates
